@@ -7,7 +7,7 @@ from=...&to=...&history=Показать
 Теперь от нас требуется раскрутить данную SQL-инъекцию.
 Запустим sqlmap для автоматизации данного процесса.
 Изучаем https://github.com/sqlmapproject/sqlmap/wiki/Usage — там все довольно наглядно.
-python2 sqlmap.py -u http://127.0.0.1/ctf/tasks/inv/index.php --cookie="PHPSESSID=123" --forms
+`python2 sqlmap.py -u http://127.0.0.1/ctf/tasks/inv/index.php --cookie="PHPSESSID=123" --forms`
 Похоже, что sqlmap вышел на след:
 ![](https://leto39f.storage.yandex.net/rdisk/3bc4de221457e85f6dbe2e06f1ef2fcf5c13f71750888c33e6bb443068d1e763/inf/AYPHGWH0cednADJQcg5grA-rTnmBFTNjEs50Yhx-o4yX1SNYBsRw1-3VR6gq_fPpe2qO5h-ICWC1R3q2-kzL1g==?uid=0&filename=2015-05-16%2002-39-42%20%D0%90%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%20C%20%20Windows%20system32%20cmd.exe%20-%20python2%20%20sqlmap.py%20-u%20http%20%20%20127.0.0.1%20ctf%20tasks%20inv%20index.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&tknv=v2&rtoken=22c9b0f794409ec7bdec3f28ce78f66d&force_default=no)
 Жмем enter, и смотрим дальше:
