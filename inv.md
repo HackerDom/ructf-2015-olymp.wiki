@@ -8,7 +8,7 @@
 Подставим кавычку в поля to и from – получаем пустую страницу, свидетельствующую о том, что на сайте произошла ошибка.
 Теперь от нас требуется раскрутить данную SQL-инъекцию. Запустим sqlmap для автоматизации данного процесса.
 
-Изучаем https://github.com/sqlmapproject/sqlmap/wiki/Usage — там все довольно наглядно.
+Изучаем https://github.com/sqlmapproject/sqlmap/wiki/Usage.
 
 `python2 sqlmap.py -u http://127.0.0.1/ctf/tasks/inv/index.php --cookie="PHPSESSID=123" --forms`
 
