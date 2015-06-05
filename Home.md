@@ -1,6 +1,6 @@
 # Разборы заданий
 
-Часть заданий было использовано в соревновании School CTF 2015. Их разборы вы можете найти [по адресу](https://github.com/HackerDom/qctf-school-2015/wiki).
+Часть заданий было использовано в школьных соревнованиях QCTF School 2015. Разборы этих заданий можно найти в его репозитории: https://github.com/HackerDom/qctf-school-2015/wiki.
 
 * [[TrickyServer]]
 * [[auxgurado]]
